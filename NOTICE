@@ -1,0 +1,20 @@
+ARC-AGI-3 2026 solution
+Copyright 2026 ahoirg
+
+My own code and documentation are released under the MIT No Attribution
+license (LICENSE).
+
+This repository also contains code from two other projects. Those files keep
+their original licenses:
+
+- The Duck harness by Jeroen Cottaar and Tufa Labs
+  (https://github.com/Tufalabs/duck-harness, commit 7652836), MIT license as
+  declared in harness/ARC3-Inference/pyproject.toml.
+- Daniel Franzen's ARC-AGI-3 Milestone 2 solution
+  (https://github.com/da-fr/arc-agi-3-solution), Apache License 2.0
+  (licenses/Apache-2.0.txt).
+
+Modification notice (Apache License 2.0, section 4b): I modified files under
+harness/ARC3-Inference/, the SGLang launcher and the notebook. The upstream
+portions keep their original licenses, and my changes are MIT-0.
+THIRD_PARTY.md lists the source of every file and the changes.

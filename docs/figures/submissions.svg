@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 268" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect width="760" height="268" fill="#ffffff"/>
+<text x="210" y="26" font-size="15" font-weight="bold" fill="#191919">Private leaderboard score of each hidden-set submission</text>
+<text x="210" y="46" fill="#666666">One dot per submission; the bar marks the mean. Failed runs are left out.</text>
+<line x1="233.6" y1="64" x2="233.6" y2="212" stroke="#e6e6e6"/>
+<text x="233.6" y="230" text-anchor="middle" fill="#666666">15</text>
+<line x1="351.8" y1="64" x2="351.8" y2="212" stroke="#e6e6e6"/>
+<text x="351.8" y="230" text-anchor="middle" fill="#666666">20</text>
+<line x1="470.0" y1="64" x2="470.0" y2="212" stroke="#e6e6e6"/>
+<text x="470.0" y="230" text-anchor="middle" fill="#666666">25</text>
+<line x1="588.2" y1="64" x2="588.2" y2="212" stroke="#e6e6e6"/>
+<text x="588.2" y="230" text-anchor="middle" fill="#666666">30</text>
+<line x1="706.4" y1="64" x2="706.4" y2="212" stroke="#e6e6e6"/>
+<text x="706.4" y="230" text-anchor="middle" fill="#666666">35</text>
+<text x="470.0" y="252" text-anchor="middle" fill="#666666">Private score (about half of the 110 hidden games)</text>
+<text x="196" y="97.0" text-anchor="end" fill="#191919">Franzen's notebook, rerun</text>
+<text x="196" y="114.0" text-anchor="end" fill="#666666">n = 7, mean 30.2</text>
+<circle cx="484.4" cy="101.0" r="5.5" fill="#f47230" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="638.1" cy="101.0" r="5.5" fill="#f47230" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="603.5" cy="101.0" r="5.5" fill="#f47230" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="578.3" cy="101.0" r="5.5" fill="#f47230" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="695.7" cy="101.0" r="5.5" fill="#f47230" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="591.5" cy="101.0" r="5.5" fill="#f47230" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="591.5" cy="101.0" r="10" fill="none" stroke="#191919" stroke-width="1.5"/>
+<text x="591.5" y="85.0" text-anchor="middle" fill="#191919">final score 30.14</text>
+<circle cx="564.1" cy="101.0" r="5.5" fill="#f47230" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<line x1="593.7" y1="87.0" x2="593.7" y2="115.0" stroke="#191919" stroke-width="2" stroke-linecap="round"/>
+<text x="196" y="171.0" text-anchor="end" fill="#191919">Our harness versions</text>
+<text x="196" y="188.0" text-anchor="end" fill="#666666">n = 18, mean 27.9</text>
+<circle cx="583.2" cy="175.0" r="5.5" fill="#257de0" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="583.2" cy="175.0" r="10" fill="none" stroke="#191919" stroke-width="1.5"/>
+<text x="583.2" y="159.0" text-anchor="middle" fill="#191919">selected 29.79</text>
+<circle cx="527.0" cy="175.0" r="5.5" fill="#257de0" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="578.7" cy="175.0" r="5.5" fill="#257de0" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="636.6" cy="175.0" r="5.5" fill="#257de0" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="589.8" cy="175.0" r="5.5" fill="#257de0" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="543.7" cy="175.0" r="5.5" fill="#257de0" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="621.3" cy="175.0" r="5.5" fill="#257de0" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="543.7" cy="175.0" r="5.5" fill="#257de0" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="689.8" cy="175.0" r="5.5" fill="#257de0" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="499.1" cy="175.0" r="5.5" fill="#257de0" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="499.1" cy="175.0" r="5.5" fill="#257de0" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="506.9" cy="175.0" r="5.5" fill="#257de0" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="533.6" cy="175.0" r="5.5" fill="#257de0" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="602.4" cy="175.0" r="5.5" fill="#257de0" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="580.9" cy="175.0" r="5.5" fill="#257de0" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="555.8" cy="175.0" r="5.5" fill="#257de0" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="262.5" cy="175.0" r="5.5" fill="#257de0" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<text x="262.5" y="199.0" text-anchor="middle" fill="#666666">r18</text>
+<circle cx="340.0" cy="175.0" r="5.5" fill="#257de0" fill-opacity="0.8" stroke="#ffffff" stroke-width="2"/>
+<text x="340.0" y="199.0" text-anchor="middle" fill="#666666">r18</text>
+<line x1="538.6" y1="161.0" x2="538.6" y2="189.0" stroke="#191919" stroke-width="2" stroke-linecap="round"/>
+</svg>
